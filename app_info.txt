@@ -1,0 +1,37 @@
+
+GAMING RECORDER
+Version: 1.0
+
+PROJECT TYPE:
+Android Gaming Screen Recorder
+
+TARGET DEVICE:
+Xiaomi Redmi 9 Power
+Android 12
+4 GB RAM
+
+RECORDING:
+- 480p video
+- 720p video
+- 30 FPS
+- MP4 format
+- Pause and resume
+- Save recordings
+
+AUDIO:
+- Internal audio where supported
+- Microphone recording
+
+SPECIAL FEATURES:
+- Hide Minecraft Bedrock touch controls
+- Hide Mj Launcher key-mapping overlays
+- Manual hide-region selection
+- Automatic overlay detection
+- Low-end device optimization
+
+DEVELOPMENT:
+Native Android recording engine
+Python for supporting logic where practical
+
+PROJECT GOAL:
+Create a lightweight Android gaming recorder.
